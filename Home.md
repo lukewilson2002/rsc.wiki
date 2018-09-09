@@ -1,1 +1,1 @@
-Welcome to the rsc wiki!
+For help with the installable version of RSC that can be run from the command-line, see page [Executable](https://github.com/asmoaesl/rsc/wiki/Executable). For information about the RSC syntax, see page [Syntax](https://github.com/asmoaesl/rsc/wiki/Syntax). For using RSC as a library, the documentation can be found at https://docs.rs/rsc/0.1.7/rsc/.
