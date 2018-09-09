@@ -56,4 +56,4 @@ Precedence in RSC is a little weird. The following table can explain more than I
 
 Two things to note:
 1. Functions and constants are considered to be terms themselves.
-2. Multiplication & division, like addition & subtraction, are on the same level. **`2/3*4` calculates the `2/3` first, not the `3*4`.** Same with `2-3+4`. The reason for this is because most people wouldn't trust the calculator this much and just put parenthesis like `2/(3*4)` instead, and secondly, because it would be another hundred lines of code to solve. Fork if it matters to you. Sorry for any inconveniences.
+2. Multiplication & division, like addition & subtraction, are on the same level. **`2/3*4` calculates the `2/3` first, not the `3*4`.** Same with `2-3+4`. The reason for this is because most people wouldn't trust the calculator this much and just put parenthesis like `2/(3*4)` instead, and secondly, because it would be another hundred lines of code to solve and complicate the code further. Fork if it matters to you. Sorry for any inconveniences.
