@@ -16,7 +16,7 @@ The above is valid, but the following is not.
 * `2.`
 
 # Exponentials
-RSC supports exponentials using the caret (`^`). You can enter any term to the power (`^`) of any term. Expressions like `2^3` and `3+2^3` work as you expect them to. But the expression `2^2+1` probably doesn't do what you think it does. For example:
+RSC supports exponentials using the caret (`^`). You can enter any term, to the power of, any term. Expressions like `2^3` and `3+2^3` work as you expect them to. But the expression `2^2+1` probably doesn't do what you think it does. For example:
 ```
 >2^3
 8
