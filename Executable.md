@@ -2,7 +2,7 @@ This page relates to the executable standalone version of RSC.
 
 # Installation
 RSC can be installed in a single, easy way:
-1. Install the Cargo package manager for Rust
+1. [Install the Cargo package manager for Rust](https://www.rust-lang.org/en-US/install.html)
 2. Open a Powershell or Bash
 3. Type `cargo install rsc` then hit the return key
 4. After installation, open RSC by entering `rsc` into Powershell or Bash
