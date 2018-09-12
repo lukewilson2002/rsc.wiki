@@ -22,7 +22,7 @@ Take a look at the [Releases](https://github.com/asmoaesl/rsc/releases) page. If
 # Command-line options
 You can access option information by starting RSC with the option "help", such as:
 ```
-> rsc help
+$ rsc help
 ```
 
 # Use
