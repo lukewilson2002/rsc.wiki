@@ -8,7 +8,7 @@ Take a look at the [Releases](https://github.com/asmoaesl/rsc/releases) page. If
 ## Compile Using Cargo Crates
 1. [Install the Cargo package manager for Rust](https://www.rust-lang.org/en-US/install.html)
 2. Open Powershell or Bash
-3. Type `cargo install rsc` then hit the return key
+3. Type `cargo install rsc --features=build-binary` then hit the return key
 4. After installation, open RSC by entering `rsc` into Powershell or Bash
 
 ## Compile from Source Using Cargo
@@ -16,7 +16,7 @@ Take a look at the [Releases](https://github.com/asmoaesl/rsc/releases) page. If
 2. Download master branch code as a `.zip`/`.tar.gz` file.
 3. Extract `.zip`/`.tar.gz` file into an empty folder.
 4. Open Command Prompt, Powershell, or Bash and navigate to the folder
-5. `cargo install --path .`
+5. `cargo install --path . --features=build-binary`
 6. After installation, open RSC by entering `rsc` into your terminal
 
 # Command-line options
